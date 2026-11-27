@@ -1,6 +1,4 @@
-# Hi, I'm Toni 👋
-
-*Cheat*
+# Cheat
 
 **1 · Logic.** One gate is enough for every Boolean function $f:\lbrace 0,1\rbrace^n\to\lbrace 0,1\rbrace$:
 
